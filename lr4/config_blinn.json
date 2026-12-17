@@ -1,0 +1,53 @@
+{
+  "input": {
+    "file_name": "C:\\Users\\User\\Downloads\\DepthMap_10.dat"
+  },
+  "light": {
+    "direction": [
+      0.35,
+      0.8,
+      0.55
+    ],
+    "color": [
+      1.0,
+      0.98,
+      0.95
+    ],
+    "intensity": 1.15
+  },
+  "camera": {
+    "mode": "auto",
+    "fov_deg": 36,
+    "distance_scale": 2.5,
+    "eye_offset": [
+      0.25,
+      0.55,
+      1.0
+    ],
+    "width": 960,
+    "height": 720,
+    "projection": "perspective"
+  },
+  "output": {
+    "file_name": "D:\\dsdnani\\lr34\\lr4\\DepthMap_10.stl",
+    "format": "stl",
+    "image": "D:\\dsdnani\\lr34\\lr4\\render_blinn.bmp"
+  },
+  "reflection_model": {
+    "type": "blinn",
+    "ka": 1.0,
+    "kd": 0.75,
+    "ks": 0.55,
+    "shininess": 48,
+    "albedo": [
+      0.8,
+      0.7,
+      0.62
+    ],
+    "ambient": [
+      0.16,
+      0.16,
+      0.18
+    ]
+  }
+}
